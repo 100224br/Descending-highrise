@@ -1,0 +1,34 @@
+fileFormatVersion: 2
+guid: 77f8138be56cc442eab5ab203aebdb5d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - normalChair: {fileID: 4361068875444670271, guid: c9280fe746205432abe61c5abff9bfa6, type: 3}
+  - floatingChair: {fileID: 4039786880575843460, guid: 24f999d4fa5f2441cb80146b5dad11d5, type: 3}
+  - normalPainting: {instanceID: 0}
+  - weirdPainting: {instanceID: 0}
+  - normalLight: {instanceID: 0}
+  - flickeringLight: {instanceID: 0}
+  - shadowFigure: {instanceID: 0}
+  - normalTable: {instanceID: 0}
+  - upsideDownTable: {instanceID: 0}
+  - normalWall: {instanceID: 0}
+  - wallCracks: {instanceID: 0}
+  - normalTV: {instanceID: 0}
+  - televisionStatic: {instanceID: 0}
+  - normalDoor: {instanceID: 0}
+  - randomDoorMove: {instanceID: 0}
+  - normalPlant: {instanceID: 0}
+  - growingPlant: {instanceID: 0}
+  - normalMannequin: {instanceID: 0}
+  - mannequinMove: {instanceID: 0}
+  - bloodWriting: {instanceID: 0}
+  - invisibleWall: {instanceID: 0}
+  - ghostlyWhisper: {instanceID: 0}
+  - shakingRoom: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
